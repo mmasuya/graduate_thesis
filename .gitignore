@@ -1,0 +1,26 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# macOS
+.DS_Store
+
+# Old thesis template files kept locally, but not needed for this research-plan submission
+achievement.tex
+figs/
+latexmkrc_overleaf_fast
+main.tex
+my_bthesis.cls
+readme.txt
+refs.bib
+research_plan_overleaf_fast.tex
+research_plan_overleaf_lua.tex
